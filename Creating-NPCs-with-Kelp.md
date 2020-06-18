@@ -88,6 +88,8 @@ npc.skinTexture("yourSkinTexture");
 npc.skinSignature("yourSkinSignature");
 ```
 
+The advantage of this technique is that your skin remains constant as you can download the skin texture once and save it in a config file for example. This makes you independent of other players changing their skin.
+
 ## Spawning your NPC
 If you have all the mandatory properties set, you can spawn your NPC by simply calling the spawn method. It takes a player as parameter. This player will see the NPC, others not. 
 
