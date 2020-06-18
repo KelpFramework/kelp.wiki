@@ -7,6 +7,16 @@ Getting started:
 
 
 For Developers:
+* KelpNpcs:
+  - [Creating a new KelpNpc object](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#creating-a-new-kelpnpc-object)
+  - [Assigning properties to NPCs](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#assigning-properties-to-npcs)
+    - [Mandatory properties](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#mandatory-properties)
+  - [Changing skins](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#changing-skins)
+    - [1. Using GameProfile UUID](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#1-using-gameprofile-uuid)
+    - [2. Using skin texture and signature](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#2-using-skin-texture-and-signature)
+  - [Spawning your NPC](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#spawning-your-npc)
+  - [Despawning your NPC](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#despawning-your-npc)
+  - [Updating properties](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#updating-properties)
 * KelpCommands:
   - [Creating a basic command](https://github.com/PXAV/kelp/wiki/Create-a-basic-command)
   - [Add a subcommand to a main command](https://github.com/PXAV/kelp/wiki/Add-a-subcommand-to-a-main-command)
