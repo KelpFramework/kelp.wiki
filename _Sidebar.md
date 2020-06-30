@@ -7,6 +7,13 @@ Getting started:
 
 
 For Developers:
+* KelpConfig:
+  - [Why use KelpConfigurations?](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#why-use-kelpconfigurations)
+  - [How to create a KelpConfiguration?](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#how-to-create-a-kelpconfiguration)
+  - [Defining default values](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#defining-default-values)
+  - [Retrieving values](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#retrieving-values)
+  - [How to use replacements](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#how-to-use-replacements)
+  - [Loading your config files](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#loading-your-config-files)
 * KelpNpcs:
   - [Creating a new KelpNpc object](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#creating-a-new-kelpnpc-object)
   - [Assigning properties to NPCs](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#assigning-properties-to-npcs)
