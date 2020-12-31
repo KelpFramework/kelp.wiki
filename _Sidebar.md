@@ -1,12 +1,20 @@
-Kelp Documentation
+## Kelp Documentation
 
-Getting started:
+## Getting started:
 * What is Kelp?
 * [How to setup Kelp on a server](https://github.com/PXAV/kelp/wiki/How-to-set-up-a-Kelp-server)
 * How to integrate Kelp into a plugin
 
 
-For Developers:
+### Events / Listeners
+* abc 
+* afff
+* sooooos
+
+### Schedulers
+* sfuhf dhhf
+* si
+
 * KelpConfig:
   - [Why use KelpConfigurations?](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#why-use-kelpconfigurations)
   - [How to create a KelpConfiguration?](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#how-to-create-a-kelpconfiguration)
