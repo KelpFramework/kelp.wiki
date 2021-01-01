@@ -1,0 +1,2 @@
+## What is `KelpPlayer`?
+The `KelpPlayer` class is an extended version of the normal `Player` class of Bukkit. It contains all of its methods and all entity-related methods such as teleporting, passenger handling as it is also a subclass of `LivingKelpEntity` and therefore `KelpEntity`.
