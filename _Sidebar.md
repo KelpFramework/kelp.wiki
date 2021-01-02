@@ -1,52 +1,41 @@
-## Kelp Documentation
+# Kelp Documentation
 
-## Getting started:
-* What is Kelp?
+### Getting started:
+* [What is Kelp?](https://github.com/PXAV/kelp/wiki/What-is-Kelp%3F)
 * [How to setup Kelp on a server](https://github.com/PXAV/kelp/wiki/How-to-set-up-a-Kelp-server)
-* How to integrate Kelp into a plugin
+* [How to integrate Kelp into a plugin](https://github.com/PXAV/kelp/wiki/How-to-integrate-Kelp-into-a-plugin)
 
+## Kelp Core
 
-### Events / Listeners
-* abc 
-* afff
-* sooooos
+### Basic Features
+* [Schedulers](https://github.com/PXAV/kelp/wiki/Working-with-Kelp-Schedulers)
+  * [Thread Synchronization](https://github.com/PXAV/kelp/wiki/Working-with-Kelp-Schedulers#thread-locks-and-synchronization)
+* [Events & Listener](https://github.com/PXAV/kelp/wiki/Working-with-the-Kelp-event-utils)
+  * [Kelp Custom Events](https://github.com/PXAV/kelp/wiki/Custom-Events)
+* [KelpPlayer]() 
+  * [Prompts](https://github.com/PXAV/kelp/wiki/Working-with-Prompts)
+  * [Boss Bars]()
+  * [Interactive Messages](https://github.com/PXAV/kelp/wiki/Interactive-Messages)
+* [Commands](https://github.com/PXAV/kelp/wiki/Create-a-basic-command)
+* [Inventories]()
+  * [Create Inventories]()
+  * [Custom Widgets](https://github.com/PXAV/kelp/wiki/Creating-your-own-inventory-widgets)
+* [Sidebar]()
+  * [Custom Sidebar Components]()
+* [NPCs](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp)
+* [Entities](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities)
 
-### Schedulers
-* sfuhf dhhf
-* si
+### Kelp Version Handling
+* [KelpNativeExecutor]()
 
-* KelpConfig:
-  - [Why use KelpConfigurations?](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#why-use-kelpconfigurations)
-  - [How to create a KelpConfiguration?](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#how-to-create-a-kelpconfiguration)
-  - [Defining default values](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#defining-default-values)
-  - [Retrieving values](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#retrieving-values)
-  - [How to use replacements](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#how-to-use-replacements)
-  - [Loading your config files](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations#loading-your-config-files)
-* KelpNpcs:
-  - [Creating a new KelpNpc object](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#creating-a-new-kelpnpc-object)
-  - [Assigning properties to NPCs](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#assigning-properties-to-npcs)
-    - [Mandatory properties](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#mandatory-properties)
-  - [Changing skins](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#changing-skins)
-    - [1. Using GameProfile UUID](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#1-using-gameprofile-uuid)
-    - [2. Using skin texture and signature](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#2-using-skin-texture-and-signature)
-  - [Spawning your NPC](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#spawning-your-npc)
-  - [Despawning your NPC](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#despawning-your-npc)
-  - [Updating properties](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp#updating-properties)
-* KelpCommands:
-  - [Creating a basic command](https://github.com/PXAV/kelp/wiki/Create-a-basic-command)
-  - [Add a subcommand to a main command](https://github.com/PXAV/kelp/wiki/Add-a-subcommand-to-a-main-command)
-  - [Assigning properties with onCommandRegister()](https://github.com/PXAV/kelp/wiki/Adding-properties-with-onCommandRegister())
-    - [What is `onCommandRegister`?](https://github.com/PXAV/kelp/wiki/Adding-properties-with-onCommandRegister()#what-is-oncommandregister)
-    - [Adding a command description](https://github.com/PXAV/kelp/wiki/Adding-properties-with-onCommandRegister()#adding-a-command-description)
-    - [Adding permissions](https://github.com/PXAV/kelp/wiki/Adding-properties-with-onCommandRegister()#adding-permissions)
-    - [Adding aliases](https://github.com/PXAV/kelp/wiki/Adding-properties-with-onCommandRegister()#adding-aliases)
-    - [Change default messages](https://github.com/PXAV/kelp/wiki/Adding-properties-with-onCommandRegister()#change-default-messages)
-    - [Custom parameters](https://github.com/PXAV/kelp/wiki/Adding-properties-with-onCommandRegister()#custom-parameters)
-    - [Reset argument count](https://github.com/PXAV/kelp/wiki/Adding-properties-with-onCommandRegister()#reset-argument-count)
-* KelpEntities:
-  - [Why use KelpEntities?](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities#why-use-kelpentities)
-  - [How to create KelpEntities?](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities#how-to-create-kelpentities)
-  - [Spawning entities](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities#spawning-entities)
-  - [Working with specific entity sub-types](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities#working-with-specific-entity-sub-types)
-  - [Living entities](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities#living-entities)
-  - [Converting a bukkit entity to a KelpEntity](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities#converting-a-bukkit-entity-to-a-kelpentity)
+### Kelp Utilities
+* [StringUtils]()
+* [Reflection Utils]()
+* [Text Animations]()
+* [Configuration](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations)
+
+## Kelp SQL
+* SQL Module coming soon
+
+## Kelp Connect
+* Documentation in progress
