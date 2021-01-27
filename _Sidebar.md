@@ -20,8 +20,8 @@
 * [Inventories]()
   * [Create Inventories]()
   * [Custom Widgets](https://github.com/PXAV/kelp/wiki/Creating-your-own-inventory-widgets)
-* [Sidebar]()
-  * [Custom Sidebar Components]()
+* [Scoreboard/Sidebar](https://github.com/PXAV/kelp/wiki/Creating-custom-sidebars)
+  * [Custom Sidebar Components](https://github.com/PXAV/kelp/wiki/Creating-custom-sidebar-components)
 * [NPCs](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp)
 * [Entities](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities)
 
