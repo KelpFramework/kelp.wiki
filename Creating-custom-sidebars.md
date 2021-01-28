@@ -93,7 +93,14 @@ In `AnimatedSidebars` the title animation is handled automatically by Kelp, so y
 
 
 ## Removing a sidebar
-TODO
+A sidebar can be removed using the `KelpPlayer` class. On a player simply call the `removeSidebar` method and the sidebar will be hidden and all animation schedulers will be stopped. This example removes the sidebar each time the player performs an interaction:
+```java
+@EventHandler
+public void onInteract(PlayerInteractEvent event) {
+  KelpPlayer kelpPlayer = playerRepository.getKelpPlayer(event.getPlayer());
+  kelpPlayer.removeSidebar();
+}
+```
 
 
 ## Animated Sidebars
