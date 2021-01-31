@@ -31,10 +31,10 @@ Similar to the normal event handlers, subscriptions have to be registered once f
 injector.getInstance(KelpEventRepository.class).detectSubscriptions("de.pxav.artifactId"); // (your package names)
 ```
 
-Currently, methods annotated with `@Subscribes` may not have any parameters. For the next release, it is planned to implement a `SmartInject` system allowing to use `KelpPlayer` variables when listening to `PlayerEvents`, and so on. 
+But be careful with parameters used by your annotated method. Currently, it is supported to have a `Player` or `KelpPlayer` parameter if you use any `PlayerEvent` or `KelpPlayerEvent`. 
 
 ## Dynamic event registration
-You can also create new event handlers (and unregister them) during the server runtime using the `KelpEventRepository`:
+You can also create new event handlers (and unregister them) during the server runtime using `KelpListener`:
 ```java
 eventRepository
       .listen()
