@@ -20,3 +20,6 @@ If this is not the case, check whether you chose the correct material. If you wa
 
 ## I'm kicked from the server when opening an inventory on NPC interact
 This error is a behavior caused by the way the Minecraft protocol works. You cannot receive an interact packet and send an inventory open packet in the same server tick. So try wrapping your operation into a `DelayedScheduler` with a small delay of like `50ms / 1 tick` or so.
+
+## An inventory closes immediately after I have opened it
+This is a problem that occurs when you use an `AnimatedInventory` and open another inventory or a prompt from there. The server still thinks the player wants to have the animated inventory and keeps updating the animation, which forces the player to open the previous animated inventory again. To fix this, call `KelpPlayer#closeInventory` before opening the new inventory with `KelpPlayer#openAnvilPrompt()` or `KelpPlayer#openInventory(AnimatedInventory)`. This stops the old schedulers and allows fresh inventories to be displayed correctly. 
