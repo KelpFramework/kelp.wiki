@@ -5,6 +5,9 @@
 * [How to setup Kelp on a server](https://github.com/PXAV/kelp/wiki/How-to-set-up-a-Kelp-server)
 * [How to integrate Kelp into a plugin](https://github.com/PXAV/kelp/wiki/How-to-integrate-Kelp-into-a-plugin)
 
+### Help
+* [Common development errors](https://github.com/PXAV/kelp/wiki/Common-Problems-during-Development)
+
 ## Kelp Core
 
 ### Basic Features
