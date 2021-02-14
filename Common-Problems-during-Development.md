@@ -17,3 +17,6 @@ Kelp can only store your command information consistently if you make your main 
 This might have multiple reasons. Make sure that none of your input is null (do you query your item name from a config, where the result is `null`? Or is the material `null`?). 
 
 If this is not the case, check whether you chose the correct material. If you want to create a sign item with the material `OAK_SIGN`, this refers to the block of an oak sign, but not to the item. Use `OAK_SIGN_ITEM` here instead. The same goes for banners (`BLUE_BANNER_ITEM` instead of `BLUE_BANNER`, etc.)
+
+## I'm kicked from the server when opening an inventory on NPC interact
+This error is a behavior caused by the way the Minecraft protocol works. You cannot receive an interact packet and send an inventory open packet in the same server tick. So try wrapping your operation into a `DelayedScheduler` with a small delay of like `50ms / 1 tick` or so.
