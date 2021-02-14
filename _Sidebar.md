@@ -23,7 +23,7 @@
 * [Scoreboard/Sidebar](https://github.com/PXAV/kelp/wiki/Creating-custom-sidebars)
   * [Custom Sidebar Components](https://github.com/PXAV/kelp/wiki/Creating-custom-sidebar-components)
 * [NPCs](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp)
-  * [NPC activities]()
+  * [NPC activities](https://github.com/PXAV/kelp/wiki/Custom-NpcActivities)
 * [Entities](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities)
 
 ### Kelp Version Handling
