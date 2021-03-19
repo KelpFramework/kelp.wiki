@@ -28,6 +28,9 @@
 * [NPCs](https://github.com/PXAV/kelp/wiki/Creating-NPCs-with-Kelp)
   * [NPC activities](https://github.com/PXAV/kelp/wiki/Custom-NpcActivities)
 * [Entities](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities)
+* [World](https://github.com/PXAV/kelp/wiki/Working-with-KelpWorld)
+  * [CuboidRegion](https://github.com/PXAV/kelp/wiki/Regions:-CuboidRegion)
+  * [EllipsoidRegion](https://github.com/PXAV/kelp/wiki/Regions:-EllipsoidRegion)
 
 ### Kelp Version Handling
 * [KelpNativeExecutor]()
@@ -37,6 +40,7 @@
 * [Reflection Utils]()
 * [Text Animations]()
 * [Configuration](https://github.com/PXAV/kelp/wiki/Working-with-KelpConfigurations)
+* [ConcurrentMultimap](https://github.com/PXAV/kelp/wiki/Concurrent-Multimaps)
 
 ## Kelp SQL
 * SQL Module coming soon
