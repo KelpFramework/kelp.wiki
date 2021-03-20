@@ -29,8 +29,9 @@
   * [NPC activities](https://github.com/PXAV/kelp/wiki/Custom-NpcActivities)
 * [Entities](https://github.com/PXAV/kelp/wiki/Working-with-KelpEntities)
 * [World](https://github.com/PXAV/kelp/wiki/Working-with-KelpWorld)
-  * [CuboidRegion](https://github.com/PXAV/kelp/wiki/Regions:-CuboidRegion)
-  * [EllipsoidRegion](https://github.com/PXAV/kelp/wiki/Regions:-EllipsoidRegion)
+  * [KelpRegions](https://github.com/PXAV/kelp/wiki/Regions:-KelpRegion-in-general)
+    * [CuboidRegion](https://github.com/PXAV/kelp/wiki/Regions:-CuboidRegion)
+    * [EllipsoidRegion](https://github.com/PXAV/kelp/wiki/Regions:-EllipsoidRegion)
 
 ### Kelp Version Handling
 * [KelpNativeExecutor]()
